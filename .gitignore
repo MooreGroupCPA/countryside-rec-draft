@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.npm-cache/
+dev.out
+dev.err
+dev*.out
+dev*.err
+~$*.xlsx

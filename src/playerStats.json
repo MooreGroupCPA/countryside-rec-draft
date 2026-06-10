@@ -1,0 +1,3812 @@
+[
+  {
+    "Year": 2006,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 6.2,
+    "Assists": 4.5,
+    "Rebounds": 0.7,
+    "Blocks": 0.2,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 7.5,
+    "Assists": 5.4,
+    "Rebounds": 1.4,
+    "Blocks": 0.3,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Megan Ingram",
+    "Position": "PF/C",
+    "Points": 8.8,
+    "Assists": 2.2,
+    "Rebounds": 4.6,
+    "Blocks": 1.5,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Kaylin Ingram",
+    "Position": "PG",
+    "Points": 9.2,
+    "Assists": 4.6,
+    "Rebounds": 1.7,
+    "Blocks": 0.3,
+    "Steals": 1
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Parker Neu",
+    "Position": "SF/PF",
+    "Points": 9.8,
+    "Assists": 2.9,
+    "Rebounds": 3.9,
+    "Blocks": 1.2,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Timothy Ingram",
+    "Position": "SF/PF/C",
+    "Points": 9.9,
+    "Assists": 2.8,
+    "Rebounds": 3.5,
+    "Blocks": 1.7,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Eric Pals",
+    "Position": "SG/SF",
+    "Points": 7.2,
+    "Assists": 1.5,
+    "Rebounds": 1.7,
+    "Blocks": 0.4,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 12.4,
+    "Assists": 4.7,
+    "Rebounds": 2.5,
+    "Blocks": 0.3,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 3.2,
+    "Assists": 1,
+    "Rebounds": 6.8,
+    "Blocks": 1.6,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 11.5,
+    "Assists": 2.1,
+    "Rebounds": 2.7,
+    "Blocks": 0.1,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Ryan Pandy",
+    "Position": "SG",
+    "Points": 12.2,
+    "Assists": 2,
+    "Rebounds": 4.8,
+    "Blocks": 0.1,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 10.9,
+    "Assists": 3.2,
+    "Rebounds": 3.1,
+    "Blocks": 1.3,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 8.4,
+    "Assists": 3.2,
+    "Rebounds": 2,
+    "Blocks": 0.3,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 4.5,
+    "Assists": 2.4,
+    "Rebounds": 2.5,
+    "Blocks": 0.2,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 2.4,
+    "Assists": 1.9,
+    "Rebounds": 7,
+    "Blocks": 1.3,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 19.4,
+    "Assists": 0.5,
+    "Rebounds": 6.3,
+    "Blocks": 1.2,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 17.5,
+    "Assists": 0.9,
+    "Rebounds": 2.6,
+    "Blocks": 0.3,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 7.2,
+    "Assists": 0.4,
+    "Rebounds": 7.4,
+    "Blocks": 1.7,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 12.9,
+    "Assists": 2.5,
+    "Rebounds": 2.7,
+    "Blocks": 0.4,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 7.2,
+    "Assists": 2.4,
+    "Rebounds": 7.1,
+    "Blocks": 1.4,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 10,
+    "Assists": 0.7,
+    "Rebounds": 7.3,
+    "Blocks": 1.6,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Casey Moore",
+    "Position": "PF/C",
+    "Points": 7.5,
+    "Assists": 3.5,
+    "Rebounds": 7.4,
+    "Blocks": 1.7,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Jake Newman",
+    "Position": "PG/SG",
+    "Points": 12.2,
+    "Assists": 2.5,
+    "Rebounds": 2.3,
+    "Blocks": 0,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 2.9,
+    "Assists": 2.8,
+    "Rebounds": 4.2,
+    "Blocks": 0.5,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2006,
+    "Player Name": "David Citro",
+    "Position": "SG/SF/PF/C",
+    "Points": 12.3,
+    "Assists": 1.5,
+    "Rebounds": 7.4,
+    "Blocks": 1.7,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Austin Ford",
+    "Position": "SG",
+    "Points": 8.3,
+    "Assists": 2.4,
+    "Rebounds": 2.9,
+    "Blocks": 0.1,
+    "Steals": 1
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Andrew Voit",
+    "Position": "SG",
+    "Points": 10.6,
+    "Assists": 2.5,
+    "Rebounds": 3.1,
+    "Blocks": 0.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Ernest Rillman",
+    "Position": "SG/SF/PF/C",
+    "Points": 13.2,
+    "Assists": 2.6,
+    "Rebounds": 5.4,
+    "Blocks": 0.7,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Johnny Katopis",
+    "Position": "SG/SF",
+    "Points": 9.2,
+    "Assists": 2.1,
+    "Rebounds": 4.3,
+    "Blocks": 0.6,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Julius Williams",
+    "Position": "PF/C",
+    "Points": 10.3,
+    "Assists": 0.8,
+    "Rebounds": 7.1,
+    "Blocks": 1.4,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Jared Syminski",
+    "Position": "SF/PF",
+    "Points": 8.5,
+    "Assists": 1.8,
+    "Rebounds": 6.3,
+    "Blocks": 1.3,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Matt Wynn",
+    "Position": "SG/SF",
+    "Points": 12.5,
+    "Assists": 3,
+    "Rebounds": 4.3,
+    "Blocks": 0.6,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Dylan Mandakis",
+    "Position": "SG/SF",
+    "Points": 12.2,
+    "Assists": 2.4,
+    "Rebounds": 4.5,
+    "Blocks": 0.8,
+    "Steals": 1
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Tommy Hart",
+    "Position": "SG/SF/PF/C",
+    "Points": 10.2,
+    "Assists": 2.5,
+    "Rebounds": 7,
+    "Blocks": 1.3,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Abi",
+    "Position": "SG",
+    "Points": 4.8,
+    "Assists": 0.6,
+    "Rebounds": 2,
+    "Blocks": 0.1,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Katrina",
+    "Position": "SG",
+    "Points": 1.6,
+    "Assists": 5.2,
+    "Rebounds": 1.9,
+    "Blocks": 0,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2006,
+    "Player Name": "Joey Altieri",
+    "Position": "PG",
+    "Points": 8.4,
+    "Assists": 6.7,
+    "Rebounds": 2.7,
+    "Blocks": 0.1,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 6.4,
+    "Assists": 4.5,
+    "Rebounds": 0.7,
+    "Blocks": 0.2,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 7.8,
+    "Assists": 5.5,
+    "Rebounds": 1.5,
+    "Blocks": 0.2,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Megan Ingram",
+    "Position": "PF/C",
+    "Points": 9,
+    "Assists": 2.2,
+    "Rebounds": 4.7,
+    "Blocks": 1.4,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Kaylin Ingram",
+    "Position": "PG",
+    "Points": 9.8,
+    "Assists": 4.9,
+    "Rebounds": 2,
+    "Blocks": 0.3,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Parker Neu",
+    "Position": "SF/PF",
+    "Points": 10.3,
+    "Assists": 3.1,
+    "Rebounds": 4.2,
+    "Blocks": 1.2,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Timothy Ingram",
+    "Position": "SF/PF/C",
+    "Points": 10.4,
+    "Assists": 3.1,
+    "Rebounds": 3.9,
+    "Blocks": 1.7,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Eric Pals",
+    "Position": "SG/SF",
+    "Points": 7.5,
+    "Assists": 1.5,
+    "Rebounds": 1.8,
+    "Blocks": 0.5,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 12.7,
+    "Assists": 4.9,
+    "Rebounds": 2.7,
+    "Blocks": 0.4,
+    "Steals": 1
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 3.4,
+    "Assists": 1,
+    "Rebounds": 6.9,
+    "Blocks": 1.5,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 11.4,
+    "Assists": 2,
+    "Rebounds": 2.6,
+    "Blocks": 0,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Ryan Pandy",
+    "Position": "SG",
+    "Points": 12.2,
+    "Assists": 1.9,
+    "Rebounds": 4.7,
+    "Blocks": 0.1,
+    "Steals": 1
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 10.9,
+    "Assists": 3.1,
+    "Rebounds": 3.2,
+    "Blocks": 1.4,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 8.5,
+    "Assists": 3.3,
+    "Rebounds": 2,
+    "Blocks": 0.2,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 4.6,
+    "Assists": 2.4,
+    "Rebounds": 2.4,
+    "Blocks": 0.1,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 2.6,
+    "Assists": 1.8,
+    "Rebounds": 7.1,
+    "Blocks": 1.4,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 19.6,
+    "Assists": 0.7,
+    "Rebounds": 6.3,
+    "Blocks": 1.2,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 17.8,
+    "Assists": 1.1,
+    "Rebounds": 2.7,
+    "Blocks": 0.4,
+    "Steals": 1
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 7.5,
+    "Assists": 0.6,
+    "Rebounds": 7.4,
+    "Blocks": 1.7,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 13.1,
+    "Assists": 2.7,
+    "Rebounds": 2.7,
+    "Blocks": 0.4,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 7.3,
+    "Assists": 2.4,
+    "Rebounds": 7.2,
+    "Blocks": 1.4,
+    "Steals": 0.4
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 10.2,
+    "Assists": 0.8,
+    "Rebounds": 7.4,
+    "Blocks": 1.6,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Casey Moore",
+    "Position": "PF/C",
+    "Points": 8.1,
+    "Assists": 3.7,
+    "Rebounds": 7.5,
+    "Blocks": 1.7,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Jake Newman",
+    "Position": "PG/SG",
+    "Points": 12.2,
+    "Assists": 2.5,
+    "Rebounds": 2.4,
+    "Blocks": 0,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 3.1,
+    "Assists": 2.7,
+    "Rebounds": 4.2,
+    "Blocks": 0.4,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2007,
+    "Player Name": "David Citro",
+    "Position": "SG/SF/PF/C",
+    "Points": 12.6,
+    "Assists": 1.7,
+    "Rebounds": 7.5,
+    "Blocks": 1.7,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Austin Ford",
+    "Position": "SG",
+    "Points": 8.5,
+    "Assists": 2.3,
+    "Rebounds": 3,
+    "Blocks": 0.1,
+    "Steals": 1
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Andrew Voit",
+    "Position": "SG",
+    "Points": 11,
+    "Assists": 2.7,
+    "Rebounds": 3.2,
+    "Blocks": 0.4,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Ernest Rillman",
+    "Position": "SG/SF/PF/C",
+    "Points": 13.6,
+    "Assists": 2.7,
+    "Rebounds": 5.4,
+    "Blocks": 0.7,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Johnny Katopis",
+    "Position": "SG/SF",
+    "Points": 9.4,
+    "Assists": 2.1,
+    "Rebounds": 4.3,
+    "Blocks": 0.5,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Julius Williams",
+    "Position": "PF/C",
+    "Points": 10.6,
+    "Assists": 0.8,
+    "Rebounds": 7.3,
+    "Blocks": 1.5,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Jared Syminski",
+    "Position": "SF/PF",
+    "Points": 9,
+    "Assists": 2,
+    "Rebounds": 6.4,
+    "Blocks": 1.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Matt Wynn",
+    "Position": "SG/SF",
+    "Points": 12.8,
+    "Assists": 3.1,
+    "Rebounds": 4.5,
+    "Blocks": 0.7,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Dylan Mandakis",
+    "Position": "SG/SF",
+    "Points": 12.6,
+    "Assists": 2.6,
+    "Rebounds": 4.6,
+    "Blocks": 0.8,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Tommy Hart",
+    "Position": "SG/SF/PF/C",
+    "Points": 10.3,
+    "Assists": 2.4,
+    "Rebounds": 7.1,
+    "Blocks": 1.3,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Abi",
+    "Position": "SG",
+    "Points": 4.7,
+    "Assists": 0.4,
+    "Rebounds": 2,
+    "Blocks": 0.1,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Katrina",
+    "Position": "SG",
+    "Points": 1.6,
+    "Assists": 5.1,
+    "Rebounds": 1.9,
+    "Blocks": 0,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2007,
+    "Player Name": "Joey Altieri",
+    "Position": "PG",
+    "Points": 8.6,
+    "Assists": 6.9,
+    "Rebounds": 2.6,
+    "Blocks": 0.1,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 7.1,
+    "Assists": 4.6,
+    "Rebounds": 0.9,
+    "Blocks": 0.1,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 8.4,
+    "Assists": 5.6,
+    "Rebounds": 1.6,
+    "Blocks": 0.2,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Megan Ingram",
+    "Position": "PF/C",
+    "Points": 10,
+    "Assists": 2.3,
+    "Rebounds": 5.3,
+    "Blocks": 1.5,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Kaylin Ingram",
+    "Position": "PG",
+    "Points": 10.8,
+    "Assists": 5.2,
+    "Rebounds": 2.2,
+    "Blocks": 0.3,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Parker Neu",
+    "Position": "SF/PF",
+    "Points": 11.3,
+    "Assists": 3.3,
+    "Rebounds": 4.7,
+    "Blocks": 1.3,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Timothy Ingram",
+    "Position": "SF/PF/C",
+    "Points": 11.3,
+    "Assists": 3.3,
+    "Rebounds": 4.5,
+    "Blocks": 1.7,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Eric Pals",
+    "Position": "SG/SF",
+    "Points": 8.6,
+    "Assists": 1.8,
+    "Rebounds": 2.4,
+    "Blocks": 0.6,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 13.2,
+    "Assists": 5.1,
+    "Rebounds": 2.9,
+    "Blocks": 0.4,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 4.1,
+    "Assists": 1,
+    "Rebounds": 7,
+    "Blocks": 1.5,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 11.7,
+    "Assists": 2.3,
+    "Rebounds": 2.6,
+    "Blocks": 0.1,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Ryan Pandy",
+    "Position": "SG",
+    "Points": 12.8,
+    "Assists": 2.1,
+    "Rebounds": 4.8,
+    "Blocks": 0.2,
+    "Steals": 1
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 11.3,
+    "Assists": 3.2,
+    "Rebounds": 3.7,
+    "Blocks": 1.5,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 8.9,
+    "Assists": 3.4,
+    "Rebounds": 2.1,
+    "Blocks": 0.1,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 5.3,
+    "Assists": 2.6,
+    "Rebounds": 2.4,
+    "Blocks": 0.1,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 3.5,
+    "Assists": 1.9,
+    "Rebounds": 7.4,
+    "Blocks": 1.5,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 19.8,
+    "Assists": 0.7,
+    "Rebounds": 6.3,
+    "Blocks": 1.2,
+    "Steals": 1
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 18.2,
+    "Assists": 1.2,
+    "Rebounds": 3,
+    "Blocks": 0.4,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 8,
+    "Assists": 0.7,
+    "Rebounds": 7.6,
+    "Blocks": 1.7,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 13.2,
+    "Assists": 3,
+    "Rebounds": 2.7,
+    "Blocks": 0.3,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 7.9,
+    "Assists": 2.5,
+    "Rebounds": 7.5,
+    "Blocks": 1.6,
+    "Steals": 0.4
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 10.5,
+    "Assists": 0.9,
+    "Rebounds": 7.5,
+    "Blocks": 1.6,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Casey Moore",
+    "Position": "PF/C",
+    "Points": 9.1,
+    "Assists": 3.8,
+    "Rebounds": 7.8,
+    "Blocks": 1.7,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Jake Newman",
+    "Position": "PG/SG",
+    "Points": 12.5,
+    "Assists": 3,
+    "Rebounds": 2.5,
+    "Blocks": 0.1,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 4,
+    "Assists": 2.7,
+    "Rebounds": 4.3,
+    "Blocks": 0.4,
+    "Steals": 1
+  },
+  {
+    "Year": 2008,
+    "Player Name": "David Citro",
+    "Position": "SG/SF/PF/C",
+    "Points": 12.8,
+    "Assists": 1.8,
+    "Rebounds": 7.8,
+    "Blocks": 1.7,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Austin Ford",
+    "Position": "SG",
+    "Points": 9.5,
+    "Assists": 2.5,
+    "Rebounds": 3.2,
+    "Blocks": 0.2,
+    "Steals": 1
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Andrew Voit",
+    "Position": "SG",
+    "Points": 11.8,
+    "Assists": 2.9,
+    "Rebounds": 3.4,
+    "Blocks": 0.5,
+    "Steals": 1
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Ernest Rillman",
+    "Position": "SG/SF/PF/C",
+    "Points": 14.5,
+    "Assists": 2.7,
+    "Rebounds": 5.4,
+    "Blocks": 0.7,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Johnny Katopis",
+    "Position": "SG/SF",
+    "Points": 10.2,
+    "Assists": 2.2,
+    "Rebounds": 4.5,
+    "Blocks": 0.5,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Julius Williams",
+    "Position": "PF/C",
+    "Points": 11.5,
+    "Assists": 1,
+    "Rebounds": 7.7,
+    "Blocks": 1.6,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Jared Syminski",
+    "Position": "SF/PF",
+    "Points": 9.8,
+    "Assists": 2.2,
+    "Rebounds": 6.6,
+    "Blocks": 1.3,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Matt Wynn",
+    "Position": "SG/SF",
+    "Points": 13.3,
+    "Assists": 3.3,
+    "Rebounds": 4.7,
+    "Blocks": 0.8,
+    "Steals": 1
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Dylan Mandakis",
+    "Position": "SG/SF",
+    "Points": 13,
+    "Assists": 2.8,
+    "Rebounds": 4.7,
+    "Blocks": 0.8,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Tommy Hart",
+    "Position": "SG/SF/PF/C",
+    "Points": 11.2,
+    "Assists": 2.6,
+    "Rebounds": 7.2,
+    "Blocks": 1.3,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Abi",
+    "Position": "SG",
+    "Points": 5,
+    "Assists": 0.5,
+    "Rebounds": 2,
+    "Blocks": 0.1,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Katrina",
+    "Position": "SG",
+    "Points": 2,
+    "Assists": 5.3,
+    "Rebounds": 1.9,
+    "Blocks": 0,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2008,
+    "Player Name": "Joey Altieri",
+    "Position": "PG",
+    "Points": 8.8,
+    "Assists": 7,
+    "Rebounds": 2.7,
+    "Blocks": 0.1,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 8.3,
+    "Assists": 4.9,
+    "Rebounds": 1.2,
+    "Blocks": 0.1,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 9.4,
+    "Assists": 5.7,
+    "Rebounds": 1.8,
+    "Blocks": 0.1,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Megan Ingram",
+    "Position": "PF/C",
+    "Points": 11.3,
+    "Assists": 2.5,
+    "Rebounds": 6.2,
+    "Blocks": 1.5,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Kaylin Ingram",
+    "Position": "PG",
+    "Points": 12.1,
+    "Assists": 5.6,
+    "Rebounds": 2.6,
+    "Blocks": 0.3,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Parker Neu",
+    "Position": "SF/PF",
+    "Points": 12.7,
+    "Assists": 3.6,
+    "Rebounds": 5.4,
+    "Blocks": 1.3,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Timothy Ingram",
+    "Position": "SF/PF/C",
+    "Points": 12.6,
+    "Assists": 3.5,
+    "Rebounds": 5.3,
+    "Blocks": 1.7,
+    "Steals": 1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Eric Pals",
+    "Position": "SG/SF",
+    "Points": 10.2,
+    "Assists": 2.3,
+    "Rebounds": 3.2,
+    "Blocks": 0.7,
+    "Steals": 1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 13.8,
+    "Assists": 5.3,
+    "Rebounds": 3.2,
+    "Blocks": 0.5,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 5.3,
+    "Assists": 1.2,
+    "Rebounds": 7.3,
+    "Blocks": 1.5,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 12.2,
+    "Assists": 2.8,
+    "Rebounds": 2.8,
+    "Blocks": 0.1,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Ryan Pandy",
+    "Position": "SG",
+    "Points": 13.6,
+    "Assists": 2.5,
+    "Rebounds": 5,
+    "Blocks": 0.3,
+    "Steals": 1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 11.8,
+    "Assists": 3.4,
+    "Rebounds": 4.5,
+    "Blocks": 1.7,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 9.6,
+    "Assists": 3.7,
+    "Rebounds": 2.2,
+    "Blocks": 0.1,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 6.4,
+    "Assists": 3,
+    "Rebounds": 2.5,
+    "Blocks": 0.1,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 4.8,
+    "Assists": 2,
+    "Rebounds": 7.8,
+    "Blocks": 1.6,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 20.2,
+    "Assists": 0.8,
+    "Rebounds": 6.4,
+    "Blocks": 1.1,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 18.7,
+    "Assists": 1.4,
+    "Rebounds": 3.3,
+    "Blocks": 0.5,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 8.7,
+    "Assists": 0.8,
+    "Rebounds": 7.9,
+    "Blocks": 1.7,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 13.4,
+    "Assists": 3.3,
+    "Rebounds": 2.8,
+    "Blocks": 0.3,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 8.8,
+    "Assists": 2.6,
+    "Rebounds": 7.9,
+    "Blocks": 1.7,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 10.9,
+    "Assists": 1,
+    "Rebounds": 7.8,
+    "Blocks": 1.6,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Casey Moore",
+    "Position": "PF/C",
+    "Points": 10.5,
+    "Assists": 3.8,
+    "Rebounds": 8.1,
+    "Blocks": 1.8,
+    "Steals": 1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Jake Newman",
+    "Position": "PG/SG",
+    "Points": 13.1,
+    "Assists": 3.7,
+    "Rebounds": 2.8,
+    "Blocks": 0.2,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 5.4,
+    "Assists": 2.9,
+    "Rebounds": 4.5,
+    "Blocks": 0.5,
+    "Steals": 1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "David Citro",
+    "Position": "SG/SF/PF/C",
+    "Points": 13.1,
+    "Assists": 1.9,
+    "Rebounds": 8.2,
+    "Blocks": 1.8,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Austin Ford",
+    "Position": "SG",
+    "Points": 11,
+    "Assists": 2.8,
+    "Rebounds": 3.4,
+    "Blocks": 0.3,
+    "Steals": 1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Andrew Voit",
+    "Position": "SG",
+    "Points": 12.8,
+    "Assists": 3.2,
+    "Rebounds": 3.7,
+    "Blocks": 0.5,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Ernest Rillman",
+    "Position": "SG/SF/PF/C",
+    "Points": 15.7,
+    "Assists": 2.7,
+    "Rebounds": 5.4,
+    "Blocks": 0.7,
+    "Steals": 1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Johnny Katopis",
+    "Position": "SG/SF",
+    "Points": 11.3,
+    "Assists": 2.5,
+    "Rebounds": 4.7,
+    "Blocks": 0.5,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Julius Williams",
+    "Position": "PF/C",
+    "Points": 12.8,
+    "Assists": 1.3,
+    "Rebounds": 8.3,
+    "Blocks": 1.8,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Jared Syminski",
+    "Position": "SF/PF",
+    "Points": 10.8,
+    "Assists": 2.3,
+    "Rebounds": 7,
+    "Blocks": 1.4,
+    "Steals": 1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Matt Wynn",
+    "Position": "SG/SF",
+    "Points": 13.9,
+    "Assists": 3.4,
+    "Rebounds": 5.1,
+    "Blocks": 0.8,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Dylan Mandakis",
+    "Position": "SG/SF",
+    "Points": 13.6,
+    "Assists": 2.9,
+    "Rebounds": 5,
+    "Blocks": 0.8,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Tommy Hart",
+    "Position": "SG/SF/PF/C",
+    "Points": 12.4,
+    "Assists": 2.9,
+    "Rebounds": 7.4,
+    "Blocks": 1.4,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Abi",
+    "Position": "SG",
+    "Points": 5.4,
+    "Assists": 0.7,
+    "Rebounds": 2,
+    "Blocks": 0.1,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Katrina",
+    "Position": "SG",
+    "Points": 2.5,
+    "Assists": 5.6,
+    "Rebounds": 1.9,
+    "Blocks": 0,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2009,
+    "Player Name": "Joey Altieri",
+    "Position": "PG",
+    "Points": 9.1,
+    "Assists": 7.3,
+    "Rebounds": 2.7,
+    "Blocks": 0.1,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 10,
+    "Assists": 5.5,
+    "Rebounds": 1.9,
+    "Blocks": 0.4,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 11,
+    "Assists": 6.2,
+    "Rebounds": 2.4,
+    "Blocks": 0.3,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Megan Ingram",
+    "Position": "PF/C",
+    "Points": 13.2,
+    "Assists": 3.1,
+    "Rebounds": 7.5,
+    "Blocks": 2,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Kaylin Ingram",
+    "Position": "PG",
+    "Points": 13.5,
+    "Assists": 5.7,
+    "Rebounds": 2.7,
+    "Blocks": 0.1,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Parker Neu",
+    "Position": "SF/PF",
+    "Points": 13.9,
+    "Assists": 3.5,
+    "Rebounds": 5.9,
+    "Blocks": 1.1,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Timothy Ingram",
+    "Position": "SF/PF/C",
+    "Points": 13.8,
+    "Assists": 3.6,
+    "Rebounds": 6,
+    "Blocks": 1.5,
+    "Steals": 1
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Eric Pals",
+    "Position": "SG/SF",
+    "Points": 11.8,
+    "Assists": 2.6,
+    "Rebounds": 4,
+    "Blocks": 0.8,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 14.3,
+    "Assists": 5.2,
+    "Rebounds": 3.1,
+    "Blocks": 0.2,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 7,
+    "Assists": 1.6,
+    "Rebounds": 8.1,
+    "Blocks": 1.9,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 12.9,
+    "Assists": 3.6,
+    "Rebounds": 3.2,
+    "Blocks": 0.4,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Ryan Pandy",
+    "Position": "SG",
+    "Points": 14.8,
+    "Assists": 3.2,
+    "Rebounds": 5.6,
+    "Blocks": 0.5,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 12.2,
+    "Assists": 3.5,
+    "Rebounds": 5.4,
+    "Blocks": 1.8,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 10.8,
+    "Assists": 4.4,
+    "Rebounds": 2.6,
+    "Blocks": 0.4,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 8.1,
+    "Assists": 3.9,
+    "Rebounds": 3,
+    "Blocks": 0.4,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 6.4,
+    "Assists": 2.2,
+    "Rebounds": 8.3,
+    "Blocks": 1.8,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 20.7,
+    "Assists": 1,
+    "Rebounds": 6.5,
+    "Blocks": 1.1,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 19,
+    "Assists": 1.2,
+    "Rebounds": 3.3,
+    "Blocks": 0.2,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 9.6,
+    "Assists": 1,
+    "Rebounds": 8.1,
+    "Blocks": 1.7,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 13.7,
+    "Assists": 3.7,
+    "Rebounds": 2.8,
+    "Blocks": 0.2,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 9.6,
+    "Assists": 2.6,
+    "Rebounds": 8.2,
+    "Blocks": 1.7,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 11.7,
+    "Assists": 1.3,
+    "Rebounds": 8.2,
+    "Blocks": 1.8,
+    "Steals": 0.5
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Casey Moore",
+    "Position": "PF/C",
+    "Points": 12,
+    "Assists": 3.7,
+    "Rebounds": 8.4,
+    "Blocks": 1.6,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Jake Newman",
+    "Position": "PG/SG",
+    "Points": 13.8,
+    "Assists": 4.6,
+    "Rebounds": 3.2,
+    "Blocks": 0.4,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 7.4,
+    "Assists": 3.3,
+    "Rebounds": 5.1,
+    "Blocks": 0.8,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2010,
+    "Player Name": "David Citro",
+    "Position": "SG/SF/PF/C",
+    "Points": 13.5,
+    "Assists": 2,
+    "Rebounds": 8.6,
+    "Blocks": 1.8,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Austin Ford",
+    "Position": "SG",
+    "Points": 12.7,
+    "Assists": 3.3,
+    "Rebounds": 3.8,
+    "Blocks": 0.5,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Andrew Voit",
+    "Position": "SG",
+    "Points": 13.6,
+    "Assists": 3.1,
+    "Rebounds": 3.5,
+    "Blocks": 0.3,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Ernest Rillman",
+    "Position": "SG/SF/PF/C",
+    "Points": 17.4,
+    "Assists": 2.9,
+    "Rebounds": 5.4,
+    "Blocks": 0.7,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Johnny Katopis",
+    "Position": "SG/SF",
+    "Points": 13,
+    "Assists": 3.1,
+    "Rebounds": 5.4,
+    "Blocks": 0.8,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Julius Williams",
+    "Position": "PF/C",
+    "Points": 14,
+    "Assists": 1.4,
+    "Rebounds": 8.8,
+    "Blocks": 1.9,
+    "Steals": 1
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Jared Syminski",
+    "Position": "SF/PF",
+    "Points": 11.9,
+    "Assists": 2.3,
+    "Rebounds": 7.1,
+    "Blocks": 1.2,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Matt Wynn",
+    "Position": "SG/SF",
+    "Points": 14.3,
+    "Assists": 3.2,
+    "Rebounds": 5.1,
+    "Blocks": 0.6,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Dylan Mandakis",
+    "Position": "SG/SF",
+    "Points": 14.2,
+    "Assists": 3,
+    "Rebounds": 5.1,
+    "Blocks": 0.6,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Tommy Hart",
+    "Position": "SG/SF/PF/C",
+    "Points": 14,
+    "Assists": 3.5,
+    "Rebounds": 7.8,
+    "Blocks": 1.4,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Abi",
+    "Position": "SG",
+    "Points": 6.1,
+    "Assists": 1,
+    "Rebounds": 2,
+    "Blocks": 0.1,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Katrina",
+    "Position": "SG",
+    "Points": 3.2,
+    "Assists": 6,
+    "Rebounds": 1.9,
+    "Blocks": 0,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2010,
+    "Player Name": "Joey Altieri",
+    "Position": "PG",
+    "Points": 9.6,
+    "Assists": 7.8,
+    "Rebounds": 3,
+    "Blocks": 0.1,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 11.6,
+    "Assists": 5.9,
+    "Rebounds": 2.3,
+    "Blocks": 0.4,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 12.5,
+    "Assists": 6.6,
+    "Rebounds": 2.8,
+    "Blocks": 0.3,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Megan Ingram",
+    "Position": "PF/C",
+    "Points": 14.7,
+    "Assists": 3.3,
+    "Rebounds": 8.5,
+    "Blocks": 2.1,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Kaylin Ingram",
+    "Position": "PG",
+    "Points": 15.2,
+    "Assists": 6.3,
+    "Rebounds": 3.1,
+    "Blocks": 0.2,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Parker Neu",
+    "Position": "SF/PF",
+    "Points": 15.5,
+    "Assists": 3.8,
+    "Rebounds": 6.7,
+    "Blocks": 1.1,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Timothy Ingram",
+    "Position": "SF/PF/C",
+    "Points": 15.4,
+    "Assists": 4,
+    "Rebounds": 7,
+    "Blocks": 1.6,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Eric Pals",
+    "Position": "SG/SF",
+    "Points": 13.5,
+    "Assists": 3,
+    "Rebounds": 4.7,
+    "Blocks": 0.7,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 15.2,
+    "Assists": 5.6,
+    "Rebounds": 3.5,
+    "Blocks": 0.3,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 8.6,
+    "Assists": 1.9,
+    "Rebounds": 8.6,
+    "Blocks": 2,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 13.5,
+    "Assists": 4.2,
+    "Rebounds": 3.3,
+    "Blocks": 0.4,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Ryan Pandy",
+    "Position": "SG",
+    "Points": 15.6,
+    "Assists": 3.5,
+    "Rebounds": 5.7,
+    "Blocks": 0.5,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 12.8,
+    "Assists": 3.5,
+    "Rebounds": 6.3,
+    "Blocks": 1.8,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 11.8,
+    "Assists": 4.9,
+    "Rebounds": 2.9,
+    "Blocks": 0.4,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 9.6,
+    "Assists": 4.4,
+    "Rebounds": 3.2,
+    "Blocks": 0.4,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 8,
+    "Assists": 2.2,
+    "Rebounds": 8.7,
+    "Blocks": 1.9,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 21.4,
+    "Assists": 1.3,
+    "Rebounds": 6.7,
+    "Blocks": 1.2,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 19.8,
+    "Assists": 1.5,
+    "Rebounds": 3.8,
+    "Blocks": 0.3,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 10.8,
+    "Assists": 1.4,
+    "Rebounds": 8.7,
+    "Blocks": 1.9,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 14.2,
+    "Assists": 4.3,
+    "Rebounds": 3,
+    "Blocks": 0.3,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 10.6,
+    "Assists": 2.6,
+    "Rebounds": 8.6,
+    "Blocks": 1.8,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 12.4,
+    "Assists": 1.7,
+    "Rebounds": 8.8,
+    "Blocks": 2,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Casey Moore",
+    "Position": "PF/C",
+    "Points": 13.8,
+    "Assists": 3.9,
+    "Rebounds": 8.9,
+    "Blocks": 1.8,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Jake Newman",
+    "Position": "PG/SG",
+    "Points": 14.3,
+    "Assists": 5.2,
+    "Rebounds": 3.4,
+    "Blocks": 0.4,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 9.2,
+    "Assists": 3.4,
+    "Rebounds": 5.4,
+    "Blocks": 0.8,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "David Citro",
+    "Position": "SG/SF/PF/C",
+    "Points": 14,
+    "Assists": 2.2,
+    "Rebounds": 9.2,
+    "Blocks": 2,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Austin Ford",
+    "Position": "SG",
+    "Points": 14.3,
+    "Assists": 3.5,
+    "Rebounds": 4,
+    "Blocks": 0.5,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Andrew Voit",
+    "Position": "SG",
+    "Points": 14.8,
+    "Assists": 3.3,
+    "Rebounds": 3.7,
+    "Blocks": 0.3,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Ernest Rillman",
+    "Position": "SG/SF/PF/C",
+    "Points": 18.9,
+    "Assists": 3,
+    "Rebounds": 5.4,
+    "Blocks": 0.7,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Johnny Katopis",
+    "Position": "SG/SF",
+    "Points": 14.4,
+    "Assists": 3.4,
+    "Rebounds": 5.8,
+    "Blocks": 0.8,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Julius Williams",
+    "Position": "PF/C",
+    "Points": 15.3,
+    "Assists": 1.5,
+    "Rebounds": 9.3,
+    "Blocks": 2,
+    "Steals": 1
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Jared Syminski",
+    "Position": "SF/PF",
+    "Points": 13.2,
+    "Assists": 2.6,
+    "Rebounds": 7.6,
+    "Blocks": 1.3,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Matt Wynn",
+    "Position": "SG/SF",
+    "Points": 15.1,
+    "Assists": 3.4,
+    "Rebounds": 5.4,
+    "Blocks": 0.6,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Dylan Mandakis",
+    "Position": "SG/SF",
+    "Points": 15.1,
+    "Assists": 3.3,
+    "Rebounds": 5.5,
+    "Blocks": 0.7,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Tommy Hart",
+    "Position": "SG/SF/PF/C",
+    "Points": 15.3,
+    "Assists": 3.8,
+    "Rebounds": 7.9,
+    "Blocks": 1.4,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Abi",
+    "Position": "SG",
+    "Points": 6.4,
+    "Assists": 1.1,
+    "Rebounds": 2,
+    "Blocks": 0.1,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Katrina",
+    "Position": "SG",
+    "Points": 3.6,
+    "Assists": 6.2,
+    "Rebounds": 1.9,
+    "Blocks": 0,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2011,
+    "Player Name": "Joey Altieri",
+    "Position": "PG",
+    "Points": 10.1,
+    "Assists": 8.2,
+    "Rebounds": 3.2,
+    "Blocks": 0.1,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 13.3,
+    "Assists": 6.3,
+    "Rebounds": 2.8,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 14.1,
+    "Assists": 6.9,
+    "Rebounds": 3.3,
+    "Blocks": 0.3,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Megan Ingram",
+    "Position": "PF/C",
+    "Points": 16,
+    "Assists": 3.5,
+    "Rebounds": 9.4,
+    "Blocks": 2.1,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Kaylin Ingram",
+    "Position": "PG",
+    "Points": 16.7,
+    "Assists": 6.7,
+    "Rebounds": 3.6,
+    "Blocks": 0.3,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Parker Neu",
+    "Position": "SF/PF",
+    "Points": 16.9,
+    "Assists": 4.1,
+    "Rebounds": 7.4,
+    "Blocks": 1.2,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Timothy Ingram",
+    "Position": "SF/PF/C",
+    "Points": 16.7,
+    "Assists": 4.4,
+    "Rebounds": 7.9,
+    "Blocks": 1.7,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Eric Pals",
+    "Position": "SG/SF",
+    "Points": 14.9,
+    "Assists": 3.3,
+    "Rebounds": 5.4,
+    "Blocks": 0.7,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 16.2,
+    "Assists": 6,
+    "Rebounds": 3.9,
+    "Blocks": 0.4,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 10.3,
+    "Assists": 2.1,
+    "Rebounds": 9.1,
+    "Blocks": 2.2,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 14,
+    "Assists": 4.7,
+    "Rebounds": 3.4,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Ryan Pandy",
+    "Position": "SG",
+    "Points": 16.3,
+    "Assists": 3.7,
+    "Rebounds": 5.9,
+    "Blocks": 0.5,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 13.3,
+    "Assists": 3.5,
+    "Rebounds": 7.2,
+    "Blocks": 1.9,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 12.8,
+    "Assists": 5.3,
+    "Rebounds": 3.2,
+    "Blocks": 0.4,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 11.1,
+    "Assists": 5,
+    "Rebounds": 3.4,
+    "Blocks": 0.4,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 9.7,
+    "Assists": 2.3,
+    "Rebounds": 9.1,
+    "Blocks": 1.9,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 22,
+    "Assists": 1.6,
+    "Rebounds": 7,
+    "Blocks": 1.2,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 20.6,
+    "Assists": 1.8,
+    "Rebounds": 4.3,
+    "Blocks": 0.4,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 11.9,
+    "Assists": 1.8,
+    "Rebounds": 9.2,
+    "Blocks": 2.1,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 14.6,
+    "Assists": 4.9,
+    "Rebounds": 3.3,
+    "Blocks": 0.4,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 11.7,
+    "Assists": 2.7,
+    "Rebounds": 9,
+    "Blocks": 1.9,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 13.2,
+    "Assists": 2,
+    "Rebounds": 9.3,
+    "Blocks": 2.2,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Casey Moore",
+    "Position": "PF/C",
+    "Points": 15.4,
+    "Assists": 4.1,
+    "Rebounds": 9.4,
+    "Blocks": 1.9,
+    "Steals": 1
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Jake Newman",
+    "Position": "PG/SG",
+    "Points": 14.7,
+    "Assists": 5.8,
+    "Rebounds": 3.5,
+    "Blocks": 0.4,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 11.1,
+    "Assists": 3.5,
+    "Rebounds": 5.6,
+    "Blocks": 0.8,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2012,
+    "Player Name": "David Citro",
+    "Position": "SG/SF/PF/C",
+    "Points": 14.5,
+    "Assists": 2.5,
+    "Rebounds": 9.8,
+    "Blocks": 2.2,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Austin Ford",
+    "Position": "SG",
+    "Points": 15.6,
+    "Assists": 3.7,
+    "Rebounds": 4.1,
+    "Blocks": 0.5,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Andrew Voit",
+    "Position": "SG",
+    "Points": 15.8,
+    "Assists": 3.6,
+    "Rebounds": 3.9,
+    "Blocks": 0.4,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Ernest Rillman",
+    "Position": "SG/SF/PF/C",
+    "Points": 20.3,
+    "Assists": 3,
+    "Rebounds": 5.4,
+    "Blocks": 0.7,
+    "Steals": 1
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Johnny Katopis",
+    "Position": "SG/SF",
+    "Points": 15.5,
+    "Assists": 3.7,
+    "Rebounds": 6.1,
+    "Blocks": 0.8,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Julius Williams",
+    "Position": "PF/C",
+    "Points": 16.5,
+    "Assists": 1.7,
+    "Rebounds": 9.8,
+    "Blocks": 2,
+    "Steals": 1
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Jared Syminski",
+    "Position": "SF/PF",
+    "Points": 14.4,
+    "Assists": 2.9,
+    "Rebounds": 8,
+    "Blocks": 1.5,
+    "Steals": 1
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Matt Wynn",
+    "Position": "SG/SF",
+    "Points": 15.7,
+    "Assists": 3.5,
+    "Rebounds": 5.7,
+    "Blocks": 0.7,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Dylan Mandakis",
+    "Position": "SG/SF",
+    "Points": 15.9,
+    "Assists": 3.6,
+    "Rebounds": 5.9,
+    "Blocks": 0.8,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Tommy Hart",
+    "Position": "SG/SF/PF/C",
+    "Points": 16.4,
+    "Assists": 4,
+    "Rebounds": 8,
+    "Blocks": 1.4,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Abi",
+    "Position": "SG",
+    "Points": 6.7,
+    "Assists": 1.1,
+    "Rebounds": 2,
+    "Blocks": 0.1,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Katrina",
+    "Position": "SG",
+    "Points": 4.1,
+    "Assists": 6.3,
+    "Rebounds": 1.9,
+    "Blocks": 0,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2012,
+    "Player Name": "Joey Altieri",
+    "Position": "PG",
+    "Points": 10.6,
+    "Assists": 8.6,
+    "Rebounds": 3.3,
+    "Blocks": 0.1,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 14.9,
+    "Assists": 6.7,
+    "Rebounds": 3.2,
+    "Blocks": 0.4,
+    "Steals": 1.9
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 15.6,
+    "Assists": 7.3,
+    "Rebounds": 3.7,
+    "Blocks": 0.3,
+    "Steals": 1.9
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Megan Ingram",
+    "Position": "PF/C",
+    "Points": 16.9,
+    "Assists": 3.5,
+    "Rebounds": 10,
+    "Blocks": 2.1,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Kaylin Ingram",
+    "Position": "PG",
+    "Points": 17.8,
+    "Assists": 7.1,
+    "Rebounds": 3.9,
+    "Blocks": 0.3,
+    "Steals": 1.8
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Parker Neu",
+    "Position": "SF/PF",
+    "Points": 18,
+    "Assists": 4.4,
+    "Rebounds": 7.9,
+    "Blocks": 1.3,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Timothy Ingram",
+    "Position": "SF/PF/C",
+    "Points": 17.7,
+    "Assists": 4.6,
+    "Rebounds": 8.6,
+    "Blocks": 1.7,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Eric Pals",
+    "Position": "SG/SF",
+    "Points": 15.9,
+    "Assists": 3.5,
+    "Rebounds": 5.8,
+    "Blocks": 0.7,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 17.1,
+    "Assists": 6.3,
+    "Rebounds": 4.3,
+    "Blocks": 0.5,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 11.9,
+    "Assists": 2.4,
+    "Rebounds": 9.6,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 14.5,
+    "Assists": 5.3,
+    "Rebounds": 3.5,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Ryan Pandy",
+    "Position": "SG",
+    "Points": 16.7,
+    "Assists": 3.9,
+    "Rebounds": 5.9,
+    "Blocks": 0.5,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 13.9,
+    "Assists": 3.6,
+    "Rebounds": 8.2,
+    "Blocks": 2,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 13.7,
+    "Assists": 5.8,
+    "Rebounds": 3.4,
+    "Blocks": 0.4,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 12.5,
+    "Assists": 5.5,
+    "Rebounds": 3.5,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 11.3,
+    "Assists": 2.3,
+    "Rebounds": 9.4,
+    "Blocks": 2,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 22.6,
+    "Assists": 1.9,
+    "Rebounds": 7.2,
+    "Blocks": 1.2,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 21.4,
+    "Assists": 2,
+    "Rebounds": 4.8,
+    "Blocks": 0.6,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 13.1,
+    "Assists": 2.2,
+    "Rebounds": 9.7,
+    "Blocks": 2.3,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 15.1,
+    "Assists": 5.5,
+    "Rebounds": 3.5,
+    "Blocks": 0.4,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 12.8,
+    "Assists": 2.8,
+    "Rebounds": 9.4,
+    "Blocks": 1.9,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 14,
+    "Assists": 2.3,
+    "Rebounds": 9.8,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Casey Moore",
+    "Position": "PF/C",
+    "Points": 16.5,
+    "Assists": 4.1,
+    "Rebounds": 9.7,
+    "Blocks": 1.9,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Jake Newman",
+    "Position": "PG/SG",
+    "Points": 15,
+    "Assists": 6.1,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 12.9,
+    "Assists": 3.6,
+    "Rebounds": 5.8,
+    "Blocks": 0.8,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2013,
+    "Player Name": "David Citro",
+    "Position": "SG/SF/PF/C",
+    "Points": 14.7,
+    "Assists": 2.5,
+    "Rebounds": 10.1,
+    "Blocks": 2.2,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Austin Ford",
+    "Position": "SG",
+    "Points": 16.5,
+    "Assists": 3.8,
+    "Rebounds": 4.1,
+    "Blocks": 0.5,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Andrew Voit",
+    "Position": "SG",
+    "Points": 16.6,
+    "Assists": 3.8,
+    "Rebounds": 4.1,
+    "Blocks": 0.5,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Ernest Rillman",
+    "Position": "SG/SF/PF/C",
+    "Points": 21.2,
+    "Assists": 3,
+    "Rebounds": 5.4,
+    "Blocks": 0.7,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Johnny Katopis",
+    "Position": "SG/SF",
+    "Points": 16.3,
+    "Assists": 3.7,
+    "Rebounds": 6.1,
+    "Blocks": 0.8,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Julius Williams",
+    "Position": "PF/C",
+    "Points": 17.3,
+    "Assists": 1.8,
+    "Rebounds": 10.1,
+    "Blocks": 2.1,
+    "Steals": 1
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Jared Syminski",
+    "Position": "SF/PF",
+    "Points": 15.3,
+    "Assists": 3,
+    "Rebounds": 8.3,
+    "Blocks": 1.5,
+    "Steals": 1
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Matt Wynn",
+    "Position": "SG/SF",
+    "Points": 16.2,
+    "Assists": 3.6,
+    "Rebounds": 6,
+    "Blocks": 0.8,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Dylan Mandakis",
+    "Position": "SG/SF",
+    "Points": 16.4,
+    "Assists": 3.7,
+    "Rebounds": 6.1,
+    "Blocks": 0.8,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Tommy Hart",
+    "Position": "SG/SF/PF/C",
+    "Points": 17.1,
+    "Assists": 4.1,
+    "Rebounds": 8,
+    "Blocks": 1.4,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Abi",
+    "Position": "SG",
+    "Points": 6.9,
+    "Assists": 1.1,
+    "Rebounds": 2,
+    "Blocks": 0.1,
+    "Steals": 0.6
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Katrina",
+    "Position": "SG",
+    "Points": 4.3,
+    "Assists": 6.4,
+    "Rebounds": 1.9,
+    "Blocks": 0,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2013,
+    "Player Name": "Joey Altieri",
+    "Position": "PG",
+    "Points": 10.7,
+    "Assists": 8.7,
+    "Rebounds": 3.3,
+    "Blocks": 0.1,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 16.2,
+    "Assists": 7,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 2
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 16.9,
+    "Assists": 7.5,
+    "Rebounds": 4,
+    "Blocks": 0.3,
+    "Steals": 2.1
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Megan Ingram",
+    "Position": "PF/C",
+    "Points": 17.2,
+    "Assists": 3.6,
+    "Rebounds": 10.1,
+    "Blocks": 2.2,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Kaylin Ingram",
+    "Position": "PG",
+    "Points": 18.1,
+    "Assists": 7.2,
+    "Rebounds": 4,
+    "Blocks": 0.4,
+    "Steals": 2
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Parker Neu",
+    "Position": "SF/PF",
+    "Points": 18.4,
+    "Assists": 4.5,
+    "Rebounds": 8.2,
+    "Blocks": 1.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Timothy Ingram",
+    "Position": "SF/PF/C",
+    "Points": 18,
+    "Assists": 4.7,
+    "Rebounds": 8.8,
+    "Blocks": 1.8,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Eric Pals",
+    "Position": "SG/SF",
+    "Points": 16.5,
+    "Assists": 3.8,
+    "Rebounds": 6.2,
+    "Blocks": 0.9,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 18,
+    "Assists": 6.7,
+    "Rebounds": 4.7,
+    "Blocks": 0.6,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 13.3,
+    "Assists": 2.5,
+    "Rebounds": 10,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 14.9,
+    "Assists": 5.7,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Ryan Pandy",
+    "Position": "SG",
+    "Points": 17,
+    "Assists": 4,
+    "Rebounds": 6,
+    "Blocks": 0.6,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 14.4,
+    "Assists": 3.7,
+    "Rebounds": 9.1,
+    "Blocks": 2,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 14.6,
+    "Assists": 6.1,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 13.8,
+    "Assists": 5.9,
+    "Rebounds": 3.5,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 12.8,
+    "Assists": 2.4,
+    "Rebounds": 9.8,
+    "Blocks": 2.1,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 23.2,
+    "Assists": 2.1,
+    "Rebounds": 7.4,
+    "Blocks": 1.2,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 22.1,
+    "Assists": 2.3,
+    "Rebounds": 5.2,
+    "Blocks": 0.7,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 14.1,
+    "Assists": 2.5,
+    "Rebounds": 10.2,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 15.5,
+    "Assists": 6.1,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 13.7,
+    "Assists": 2.9,
+    "Rebounds": 9.8,
+    "Blocks": 2.1,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 14.6,
+    "Assists": 2.5,
+    "Rebounds": 10.2,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Casey Moore",
+    "Position": "PF/C",
+    "Points": 16.8,
+    "Assists": 4.2,
+    "Rebounds": 9.8,
+    "Blocks": 2,
+    "Steals": 1.3
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Jake Newman",
+    "Position": "PG/SG",
+    "Points": 15.2,
+    "Assists": 6.4,
+    "Rebounds": 3.7,
+    "Blocks": 0.5,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 14.5,
+    "Assists": 3.7,
+    "Rebounds": 6,
+    "Blocks": 0.8,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2014,
+    "Player Name": "David Citro",
+    "Position": "SG/SF/PF/C",
+    "Points": 14.8,
+    "Assists": 2.6,
+    "Rebounds": 10.2,
+    "Blocks": 2.3,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Austin Ford",
+    "Position": "SG",
+    "Points": 17,
+    "Assists": 4,
+    "Rebounds": 4.3,
+    "Blocks": 0.6,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Andrew Voit",
+    "Position": "SG",
+    "Points": 17,
+    "Assists": 4,
+    "Rebounds": 4.3,
+    "Blocks": 0.6,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Ernest Rillman",
+    "Position": "SG/SF/PF/C",
+    "Points": 21.4,
+    "Assists": 3.1,
+    "Rebounds": 5.5,
+    "Blocks": 0.8,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Johnny Katopis",
+    "Position": "SG/SF",
+    "Points": 16.5,
+    "Assists": 3.8,
+    "Rebounds": 6.2,
+    "Blocks": 0.9,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Julius Williams",
+    "Position": "PF/C",
+    "Points": 17.8,
+    "Assists": 2,
+    "Rebounds": 10.4,
+    "Blocks": 2.3,
+    "Steals": 1.1
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Jared Syminski",
+    "Position": "SF/PF",
+    "Points": 15.5,
+    "Assists": 3.1,
+    "Rebounds": 8.4,
+    "Blocks": 1.6,
+    "Steals": 1.2
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Matt Wynn",
+    "Position": "SG/SF",
+    "Points": 16.5,
+    "Assists": 3.8,
+    "Rebounds": 6.2,
+    "Blocks": 0.9,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Dylan Mandakis",
+    "Position": "SG/SF",
+    "Points": 16.5,
+    "Assists": 3.8,
+    "Rebounds": 6.2,
+    "Blocks": 0.9,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Tommy Hart",
+    "Position": "SG/SF/PF/C",
+    "Points": 17.5,
+    "Assists": 4.2,
+    "Rebounds": 8.1,
+    "Blocks": 1.5,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Abi",
+    "Position": "SG",
+    "Points": 7.1,
+    "Assists": 1.2,
+    "Rebounds": 2.1,
+    "Blocks": 0.2,
+    "Steals": 0.7
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Katrina",
+    "Position": "SG",
+    "Points": 4.6,
+    "Assists": 6.6,
+    "Rebounds": 2,
+    "Blocks": 0.1,
+    "Steals": 1
+  },
+  {
+    "Year": 2014,
+    "Player Name": "Joey Altieri",
+    "Position": "PG",
+    "Points": 10.8,
+    "Assists": 8.8,
+    "Rebounds": 3.4,
+    "Blocks": 0.2,
+    "Steals": 1.8
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 17.3,
+    "Assists": 7.2,
+    "Rebounds": 3.8,
+    "Blocks": 0.4,
+    "Steals": 2
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 17.9,
+    "Assists": 7.7,
+    "Rebounds": 4.2,
+    "Blocks": 0.3,
+    "Steals": 2.1
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 18.7,
+    "Assists": 7,
+    "Rebounds": 5.1,
+    "Blocks": 0.6,
+    "Steals": 1.8
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 14.4,
+    "Assists": 2.6,
+    "Rebounds": 10.3,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 15.3,
+    "Assists": 6.1,
+    "Rebounds": 3.6,
+    "Blocks": 0.3,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 14.8,
+    "Assists": 3.8,
+    "Rebounds": 9.8,
+    "Blocks": 2.1,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 15.2,
+    "Assists": 6.4,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 14.8,
+    "Assists": 6.2,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 14.1,
+    "Assists": 2.5,
+    "Rebounds": 10.1,
+    "Blocks": 2.1,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 23.6,
+    "Assists": 2.1,
+    "Rebounds": 7.4,
+    "Blocks": 1.2,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 22.7,
+    "Assists": 2.5,
+    "Rebounds": 5.6,
+    "Blocks": 0.7,
+    "Steals": 1.6
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 14.9,
+    "Assists": 2.6,
+    "Rebounds": 10.5,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 15.7,
+    "Assists": 6.5,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 14.6,
+    "Assists": 3,
+    "Rebounds": 10.2,
+    "Blocks": 2.2,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 15,
+    "Assists": 2.6,
+    "Rebounds": 10.5,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2015,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 15.8,
+    "Assists": 3.7,
+    "Rebounds": 6.1,
+    "Blocks": 0.8,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 18,
+    "Assists": 7.3,
+    "Rebounds": 4,
+    "Blocks": 0.4,
+    "Steals": 2
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 18.6,
+    "Assists": 7.7,
+    "Rebounds": 4.3,
+    "Blocks": 0.3,
+    "Steals": 2.1
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 19.1,
+    "Assists": 7,
+    "Rebounds": 5.1,
+    "Blocks": 0.6,
+    "Steals": 1.9
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 15.1,
+    "Assists": 2.6,
+    "Rebounds": 10.5,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 15.5,
+    "Assists": 6.4,
+    "Rebounds": 3.7,
+    "Blocks": 0.3,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 15.2,
+    "Assists": 3.9,
+    "Rebounds": 10.3,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 15.6,
+    "Assists": 6.5,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 15.4,
+    "Assists": 6.4,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 15,
+    "Assists": 2.5,
+    "Rebounds": 10.4,
+    "Blocks": 2.2,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 23.7,
+    "Assists": 2.1,
+    "Rebounds": 7.4,
+    "Blocks": 1.2,
+    "Steals": 1.4
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 23,
+    "Assists": 2.5,
+    "Rebounds": 5.7,
+    "Blocks": 0.7,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 15.3,
+    "Assists": 2.6,
+    "Rebounds": 10.5,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 15.7,
+    "Assists": 6.6,
+    "Rebounds": 3.6,
+    "Blocks": 0.4,
+    "Steals": 1.7
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 15.1,
+    "Assists": 3.1,
+    "Rebounds": 10.5,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 15.3,
+    "Assists": 2.6,
+    "Rebounds": 10.5,
+    "Blocks": 2.3,
+    "Steals": 0.8
+  },
+  {
+    "Year": 2016,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 16.7,
+    "Assists": 3.8,
+    "Rebounds": 6.2,
+    "Blocks": 0.8,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Jackson Moore",
+    "Position": "PG/SG",
+    "Points": 18.4,
+    "Assists": 7.4,
+    "Rebounds": 4.1,
+    "Blocks": 0.5,
+    "Steals": 2.1
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Julia Ingram",
+    "Position": "PG/SG",
+    "Points": 18.8,
+    "Assists": 7.8,
+    "Rebounds": 4.4,
+    "Blocks": 0.4,
+    "Steals": 2.2
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Dan Spielvogel",
+    "Position": "PG/SG/SF",
+    "Points": 19.2,
+    "Assists": 7.1,
+    "Rebounds": 5.2,
+    "Blocks": 0.7,
+    "Steals": 2
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Dallas Bruch",
+    "Position": "C",
+    "Points": 15.4,
+    "Assists": 2.7,
+    "Rebounds": 10.6,
+    "Blocks": 2.4,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Eric Patten",
+    "Position": "PG/SG",
+    "Points": 15.8,
+    "Assists": 6.7,
+    "Rebounds": 3.9,
+    "Blocks": 0.5,
+    "Steals": 1.8
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Jordan Wardell",
+    "Position": "C",
+    "Points": 15.4,
+    "Assists": 4,
+    "Rebounds": 10.6,
+    "Blocks": 2.4,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Colton Widdows",
+    "Position": "PG",
+    "Points": 15.8,
+    "Assists": 6.7,
+    "Rebounds": 3.7,
+    "Blocks": 0.5,
+    "Steals": 1.8
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Michael Solis",
+    "Position": "PG/SG",
+    "Points": 15.8,
+    "Assists": 6.7,
+    "Rebounds": 3.7,
+    "Blocks": 0.5,
+    "Steals": 1.8
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Joe Jarczynski",
+    "Position": "PF/C",
+    "Points": 15.4,
+    "Assists": 2.7,
+    "Rebounds": 10.6,
+    "Blocks": 2.4,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Andrew Murphy",
+    "Position": "SF/PF",
+    "Points": 23.8,
+    "Assists": 2.2,
+    "Rebounds": 7.5,
+    "Blocks": 1.3,
+    "Steals": 1.5
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Chris Kolaxis",
+    "Position": "PG/SG/SF",
+    "Points": 23.1,
+    "Assists": 2.6,
+    "Rebounds": 5.8,
+    "Blocks": 0.8,
+    "Steals": 1.8
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Tyler McDonald",
+    "Position": "PF/C",
+    "Points": 15.4,
+    "Assists": 2.7,
+    "Rebounds": 10.6,
+    "Blocks": 2.4,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Sheldon Reynolds",
+    "Position": "PG/SG",
+    "Points": 15.8,
+    "Assists": 6.7,
+    "Rebounds": 3.7,
+    "Blocks": 0.5,
+    "Steals": 1.8
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Brandon Giebel",
+    "Position": "SF/PF/C",
+    "Points": 15.4,
+    "Assists": 3.2,
+    "Rebounds": 10.6,
+    "Blocks": 2.4,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Tyler Witz",
+    "Position": "C",
+    "Points": 15.4,
+    "Assists": 2.7,
+    "Rebounds": 10.6,
+    "Blocks": 2.4,
+    "Steals": 0.9
+  },
+  {
+    "Year": 2017,
+    "Player Name": "Ryan Cullinane",
+    "Position": "SG/SF",
+    "Points": 17.2,
+    "Assists": 4,
+    "Rebounds": 6.4,
+    "Blocks": 0.9,
+    "Steals": 1.6
+  }
+]
